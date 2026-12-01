@@ -44,7 +44,7 @@
     "fast-shuffle": "^6.2.1",
     "linkedom": "^0.18.14",
     "p-limit": "^7.3.3",
-    "p-retry": "^8.0.1",
+    "p-retry": "^9.0.0",
     "pluralize": "^8.0.0",
     "typescript": "^7.0.2",
     "vitest": "^5.0.5",
