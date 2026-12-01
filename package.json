@@ -27,9 +27,9 @@
     "check:seasons": "node scripts/check-seasons.ts"
   },
   "dependencies": {
-    "@astrojs/sitemap": "^3.7.4",
-    "@tailwindcss/vite": "^4.3.3",
-    "astro": "^7.4.8",
+    "@astrojs/sitemap": "^3.7.6",
+    "@tailwindcss/vite": "^4.3.5",
+    "astro": "^7.4.13",
     "country-flag-icons": "^1.6.20",
     "escape-html": "^1.0.3",
     "stopword": "^3.1.5",
@@ -38,16 +38,16 @@
   },
   "devDependencies": {
     "@types/escape-html": "^1.0.4",
-    "@types/node": "^26.6.5",
+    "@types/node": "^26.6.6",
     "@types/pluralize": "^0.0.33",
     "@types/stopword": "^2.0.3",
     "fast-shuffle": "^6.2.1",
-    "linkedom": "^0.18.14",
+    "linkedom": "^0.18.15",
     "p-limit": "^7.3.3",
     "p-retry": "^8.0.1",
     "pluralize": "^8.0.0",
     "typescript": "^7.0.2",
-    "vitest": "^5.0.5",
+    "vitest": "^5.1.1",
     "wink-lemmatizer": "^3.0.4",
     "wink-lexicon": "^2.2.0"
   }
