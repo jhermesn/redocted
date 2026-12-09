@@ -41,7 +41,7 @@
     "@types/node": "^26.6.6",
     "@types/pluralize": "^0.0.33",
     "@types/stopword": "^2.0.3",
-    "fast-shuffle": "^6.2.1",
+    "fast-shuffle": "^7.0.0",
     "linkedom": "^0.18.15",
     "p-limit": "^7.3.3",
     "p-retry": "^9.0.0",
