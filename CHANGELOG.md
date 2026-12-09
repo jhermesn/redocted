@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.11.0](https://github.com/jhermesn/redocted/compare/v0.10.1...v0.11.0) (2026-12-09)
+
+
+### Features
+
+* **corpus:** add newly discovered documentation pages ([#26](https://github.com/jhermesn/redocted/issues/26)) ([12d345a](https://github.com/jhermesn/redocted/commit/12d345ac35643fd5a99940012cb657e5d262b86d))
+
 ## [0.10.1](https://github.com/jhermesn/redocted/compare/v0.10.0...v0.10.1) (2026-11-23)
 
 
